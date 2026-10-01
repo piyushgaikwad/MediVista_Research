@@ -81,3 +81,4 @@ def generate(prompt: str, image_jpeg: bytes | None = None, json_mode: bool = Fal
     except (KeyError, IndexError, ValueError, TypeError) as exc:
         raise RuntimeError("Gemini returned no text. The image may have been blocked; try a clearer photo.") from exc
     return text
+
