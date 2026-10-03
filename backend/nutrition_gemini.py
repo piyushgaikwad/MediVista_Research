@@ -94,3 +94,4 @@ def generate_menu(cuisine: str, preference: str, goal: str, days: int, allergies
             return menu
         feedback = "Your last answer broke the rules: " + "; ".join(problems[:6]) + ". Replace those dishes."
     raise RuntimeError("The AI menu did not pass the allergy and diet safety check.")
+
