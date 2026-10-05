@@ -59,3 +59,4 @@ outdir.mkdir(exist_ok=True)
 torch.save({'model': model.cpu().state_dict(), 'chars': chars, 'context': args.context}, outdir / 'medivista_tinygpt.pt')
 (outdir / 'metrics.json').write_text(json.dumps({'steps': args.steps, 'parameters': sum(p.numel() for p in model.parameters()), 'final_validation_loss': val_loss.item(), 'final_validation_perplexity': math.exp(min(val_loss.item(), 20))}, indent=2))
 print('Saved checkpoints/medivista_tinygpt.pt')
+
