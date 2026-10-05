@@ -631,3 +631,4 @@ if st.session_state.audio_notification_pending:
             st.audio(notification_wav(), format="audio/wav", autoplay=True)
 
 html_block('<div class="footer-note">MediVista © Research prototype &nbsp;·&nbsp; Medical Report Summarization &nbsp;·&nbsp; RAG-Based Question Answering &nbsp;·&nbsp; Educational use only</div>')
+
