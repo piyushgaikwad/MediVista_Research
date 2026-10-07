@@ -10,3 +10,4 @@ EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM
 MAX_UPLOAD_BYTES = int(os.getenv("MAX_UPLOAD_MB", "10")) * 1024 * 1024
 KNOWLEDGE_DIR = ROOT / "data" / "knowledge"
 VECTOR_DIR = ROOT / "vectorstore"
+
