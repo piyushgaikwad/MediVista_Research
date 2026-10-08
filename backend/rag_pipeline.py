@@ -113,3 +113,4 @@ def retrieve(question,k=4):
         if score>0: ranking.append((score,row))
     ranking.sort(key=lambda a:a[0],reverse=True)
     return [dict(text=r['text'],source=r['source'],distance=round(1/(1+score),3)) for score,r in ranking[:k]]
+
