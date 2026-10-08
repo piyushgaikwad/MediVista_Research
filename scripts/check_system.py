@@ -15,3 +15,4 @@ print('Knowledge:',json.dumps(index_status()))
 for url in ['http://127.0.0.1:11434/api/tags','http://127.0.0.1:8000/health']:
     try: print(url,requests.get(url,timeout=3).status_code)
     except requests.RequestException: print(url,'OFFLINE')
+
