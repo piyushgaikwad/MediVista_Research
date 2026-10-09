@@ -56,3 +56,4 @@ def generate_text(request: GenerateRequest):
         raise
     except Exception as exc:
         raise HTTPException(500, f'Custom model inference error: {type(exc).__name__}') from exc
+
