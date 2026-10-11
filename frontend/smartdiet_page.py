@@ -100,3 +100,4 @@ def show():
     if result['report']['findings']:
         st.caption('Report observations: ' + ' | '.join(result['report']['findings']))
     st.caption('Guidelines: ' + ' · '.join(result.get('sources', [])))
+
