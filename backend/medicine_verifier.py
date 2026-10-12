@@ -109,4 +109,3 @@ def rxnorm_exact_name_check(name: str, explicit_consent: bool = False) -> dict:
     except (requests.RequestException, ValueError):
         return {"status": "lookup_unavailable", "message": "Could not reach RxNorm. Do not infer a match."}
     return {"status": "identifier_candidates" if ids else "no_identifier", "rxcui_candidates":ids[:5], "message":"Identifiers do not validate the prescription handwriting or dosing instructions.", "reference":"https://www.nlm.nih.gov/research/umls/rxnorm/"}
-
