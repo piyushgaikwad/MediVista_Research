@@ -38,3 +38,4 @@ def review_transcription(text: str) -> dict:
         "status": "possible_matches_only" if candidates else "no_exact_catalogue_matches",
         "warning": "OCR candidates are unverified and limited to the local reference catalogue. Never infer drug identity or dosing from OCR.",
     }
+
