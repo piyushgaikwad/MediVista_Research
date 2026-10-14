@@ -127,3 +127,4 @@ def check_answer(text: str, question_id: int, choice_index: int) -> dict:
         'correct': choice_index == question['_correct_index'],
         'feedback': ('Correct. ' if choice_index == question['_correct_index'] else 'Not quite. ') + question['_explanation'],
     }
+
