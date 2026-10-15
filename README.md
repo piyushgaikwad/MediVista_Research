@@ -133,3 +133,4 @@ Multilingual medication education: `POST /prescription/translate` uses existing 
 The AI translates reviewed local facts; translations remain unverified.
 Evaluation template: `evaluation/prescription_ground_truth_template.csv`.
 To calculate CER, WER and exact name accuracy: `python evaluation/evaluate_prescription.py <labeled.csv>`.
+
