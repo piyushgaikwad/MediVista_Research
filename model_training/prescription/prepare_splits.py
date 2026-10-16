@@ -22,3 +22,4 @@ def split(seed=42):
             writer.writerows(row for k in names for row in grouped[k])
         print(name, 'prescriptions:',len(names),'line labels:',sum(map(lambda k:len(grouped[k]),names)))
 if __name__=='__main__':split()
+
