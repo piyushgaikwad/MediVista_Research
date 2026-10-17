@@ -20,3 +20,4 @@ def generate(system,user,max_tokens=650,fmt=None,model=None):
         return result
     except (requests.RequestException,ValueError,KeyError) as exc:
         raise RuntimeError('Ollama is unavailable. Run ollama serve and ollama pull llama3.2:3b; check the backend terminal.') from exc
+
