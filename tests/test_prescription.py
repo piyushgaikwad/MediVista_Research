@@ -54,3 +54,4 @@ def test_translation_hindi_mock(monkeypatch):
     monkeypatch.setattr(local_llm,'generate',lambda system,user:'Hindi example')
     x=client.post('/prescription/translate',json={'medicine_name':'metformin','language':'Hindi','confirmed_with_pharmacist_or_prescriber':True})
     assert x.status_code==200 and x.json()['explanation']=='Hindi example'
+
