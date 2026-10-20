@@ -45,3 +45,4 @@ def test_smartdiet():
 def test_missing_model_checkpoint_is_safe():
     r=client.get('/model-lab/status');assert r.status_code==200
     assert 'checkpoint_available' in r.json()
+
