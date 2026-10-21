@@ -25,3 +25,4 @@ if __name__=='__main__':
     with a.predictions.open(encoding='utf-8',newline='') as f:
         rows=list(csv.DictReader(f))
     print(scores((r['ground_truth'],r['prediction']) for r in rows))
+
