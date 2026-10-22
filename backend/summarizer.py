@@ -4,3 +4,4 @@ SYSTEM="""Explain a medical report for education, not diagnosis or treatment. Th
 def summarize(text):
     if not text.strip(): return 'No readable report text found.'
     return generate(SYSTEM,'Summarize this extracted report text; explicitly mark uncertain OCR values:\n\n'+text[:14000],max_tokens=1100)
+
