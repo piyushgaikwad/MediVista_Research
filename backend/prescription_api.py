@@ -168,3 +168,4 @@ def status():
             "ocr_default": "tesseract", "ocr_optional": "trocr",
             "drug_info": "small locally reviewed catalogue, external confirmation required",
             "clinical_status": "research-only educational prototype"}
+
