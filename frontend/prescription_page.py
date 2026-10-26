@@ -206,3 +206,4 @@ def show(api):
             except Exception as exc:
                 st.error(str(exc))
     st.caption("Prototype only; does not prescribe medication, provide patient-specific doses, or check medicine interactions.")
+
