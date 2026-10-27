@@ -31,3 +31,4 @@ def extract_text(contents: bytes, suffix: str) -> str:
     finally:
         doc.close()
     return "\n\n".join(sections)
+
