@@ -84,3 +84,4 @@ Training on a Mac CPU may be very slow; Apple Silicon MPS or an external GPU can
 python -m compileall -q backend frontend model_training
 python -m pytest -q tests
 ```
+
