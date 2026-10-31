@@ -12,4 +12,3 @@ def chat(question, report_context=''):
     if report_context.strip(): prompt+=f"Untrusted user-uploaded report (verify OCR):\n{report_context[:4000]}\n\n"
     prompt+=f"Question: {question[:1500]}"
     return {'answer':generate(SYSTEM,prompt, max_tokens=650), 'sources':[{'source':r['source'],'distance':r['distance']} for r in sources]}
-
