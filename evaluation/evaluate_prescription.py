@@ -36,3 +36,4 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('csv_file')
     args=parser.parse_args()
     with open(args.csv_file,newline='',encoding='utf-8') as f: print(evaluate(list(csv.DictReader(f))))
+
