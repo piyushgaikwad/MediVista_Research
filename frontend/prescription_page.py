@@ -21,7 +21,13 @@ def show(api):
     st.warning("Do not use OCR to choose medicines, doses, timing, or treatment. Unreadable handwriting is NOT a verified prescription.")
 
     upload = st.file_uploader("Upload synthetic or de-identified prescription", type=["png", "jpg", "jpeg", "pdf"], key="rx_upload")
-    mode_label = st.selectbox("Recognition method", ["AI vision model (best for handwriting, needs Ollama)", "Tesseract (printed text baseline)", "Microsoft TrOCR (handwriting experiment)", "Fine-tuned TrOCR (after training)"], key="rx_ocr_choice")
+    mode_label = st.selectbox("Recognition method", ["AI vision model (best for handwriting)", "Tesseract (printed text baseline)", "Microsoft TrOCR (handwriting experiment)", "Fine-tuned TrOCR (after training)"], key="rx_ocr_choice")
+    try:
+        provider = api("GET", "/prescription/status", timeout=5).get("provider")
+    except Exception:
+        provider = None
+    if "AI vision" in mode_label and provider == "gemini":
+        st.info("Cloud mode: the prescription image and its text are sent to Google Gemini. Use only synthetic or de-identified prescriptions.")
     mode_id = "vision" if "AI vision" in mode_label else "trocr-trained" if "Fine-tuned" in mode_label else ("trocr" if "TrOCR" in mode_label else "tesseract")
 
     if upload:

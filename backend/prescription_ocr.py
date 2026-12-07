@@ -157,14 +157,21 @@ def _prepare_for_vision(image: Image.Image) -> Image.Image:
 
 
 def _vision_transcribe(image: Image.Image) -> str:
+    from backend import gemini_client
+    if gemini_client.enabled():
+        color = image.copy()
+        color.thumbnail((2000, 2000), Image.LANCZOS)
+        buf = io.BytesIO()
+        color.convert("RGB").save(buf, format="JPEG", quality=92)
+        return gemini_client.generate(VISION_PROMPT, image_jpeg=buf.getvalue(), max_tokens=1500)
     import base64
     import requests
     image = _prepare_for_vision(image)
     buf = io.BytesIO()
     image.save(buf, format="JPEG", quality=90)
     try:
-        r = requests.post(f"{OLLAMA_URL}/api/chat", timeout=230, json={
-            "model": VISION_MODEL, "stream": False, "options": {"temperature": 0, "num_ctx": 8192},
+        r = requests.post(f"{OLLAMA_URL}/api/chat", timeout=200, json={
+            "model": VISION_MODEL, "stream": False, "options": {"temperature": 0, "num_ctx": 8192, "num_predict": 1024, "repeat_penalty": 1.1},
             "messages": [{"role": "user", "content": VISION_PROMPT,
                           "images": [base64.b64encode(buf.getvalue()).decode()]}]})
     except requests.RequestException as exc:

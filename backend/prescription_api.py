@@ -132,7 +132,11 @@ def summarize_transcription(req: SummarizeRequest):
         "Use only what is in the text. Never invent doses, dates or medicines. Do not use question marks anywhere."
     )
     try:
-        raw = generate(system, req.text, max_tokens=900, fmt="json", model=VISION_MODEL)
+        from backend import gemini_client
+        if gemini_client.enabled():
+            raw = gemini_client.generate(system + "\n\nPrescription text:\n" + req.text, json_mode=True, max_tokens=1500)
+        else:
+            raw = generate(system, req.text, max_tokens=900, fmt="json", model=VISION_MODEL)
         data = json.loads(raw)
     except RuntimeError as exc:
         raise HTTPException(503, str(exc)) from exc
@@ -158,6 +162,8 @@ def rxnorm_lookup(req: RxNormRequest):
 
 @router.get("/status")
 def status():
-    return {"status": "available", "ocr_default": "tesseract", "ocr_optional": "trocr",
+    from backend import gemini_client
+    return {"status": "available", "provider": "gemini" if gemini_client.enabled() else "ollama",
+            "ocr_default": "tesseract", "ocr_optional": "trocr",
             "drug_info": "small locally reviewed catalogue, external confirmation required",
             "clinical_status": "research-only educational prototype"}
