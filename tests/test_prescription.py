@@ -13,9 +13,9 @@ def test_requires_human_confirmation():
     x=client.post('/prescription/verify',json={'medicine_name':'Metformin','confirmed_with_pharmacist_or_prescriber':False})
     assert x.status_code==200 and x.json()['status']=='requires_manual_confirmation'
 
-def test_exact_match_only_no_typo_guessing():
+def test_unknown_name_without_ai_gets_default_card_not_a_guess():
     x=verified_information('metformn',True)
-    assert x['status']=='not_in_reference_catalogue'
+    assert x['status']=='default_card' and 'medicine' not in x
 
 def test_confirmed_known_source():
     x=client.post('/prescription/verify',json={'medicine_name':'Metformin','confirmed_with_pharmacist_or_prescriber':True})

@@ -124,7 +124,8 @@ def show(api):
         st.session_state.pop("rx_translation", None)
         try:
             st.session_state.rx_info = api("POST", "/prescription/verify", json={
-                "medicine_name": name.strip(), "confirmed_with_pharmacist_or_prescriber": confirmed
+                "medicine_name": name.strip(), "confirmed_with_pharmacist_or_prescriber": confirmed,
+                "context": st.session_state.get("rx_text_editor", "")[:1500],
             })
         except Exception as exc:
             st.error(str(exc))
@@ -141,7 +142,12 @@ def show(api):
                 st.write("**How it works:** " + med["how_it_works"])
                 st.write("**Common side effects:** " + ", ".join(med["side_effects"]))
                 st.write("**Important precautions:** " + " ".join(med["precautions"]))
-                st.markdown("[Read the original MedlinePlus drug information](" + med["source"] + ")")
+                if med.get("match_note"):
+                    st.warning(med["match_note"])
+                if info.get("ai_generated"):
+                    st.markdown("[Check the official label on DailyMed](" + med["source"] + ")")
+                else:
+                    st.markdown("[Read the original MedlinePlus drug information](" + med["source"] + ")")
                 st.warning(info.get("warning", "Educational information, not a treatment recommendation."))
 
                 st.markdown("#### Explain in another language")
@@ -170,8 +176,23 @@ def show(api):
                     "Original prescription, strengths, and instructions must be verified separately by a pharmacist or prescriber."
                 )
                 st.download_button("Download educational analysis (TXT)", report, "rxvision_review.txt", mime="text/plain", key="rx_download")
+        elif info.get("status") == "default_card":
+            typed = info.get("name", name)
+            st.markdown("### " + typed)
+            written = [ln.strip() for ln in st.session_state.get("rx_text_editor", "").splitlines() if typed.casefold() in ln.casefold()]
+            if written:
+                st.write("**As written on the prescription:** " + " | ".join(written[:3]))
+            st.write("**Likely meaning:** Could not be matched to a known medicine. The handwriting may have been read with a spelling error.")
+            st.markdown("**What you can do**")
+            st.markdown("- Compare the spelling with the original prescription.\n- Search the name on an official source: " +
+                        " · ".join(f"[{label}]({url})" for label, url in info.get("search_urls", {}).items()) +
+                        "\n- Show the original prescription to a pharmacist.")
+            st.markdown("**For any medicine**")
+            st.markdown("- Take it exactly as prescribed, and do not stop or change it on your own.\n"
+                        "- Tell the doctor or pharmacist about your allergies and other medicines.\n"
+                        "- Contact a doctor for a rash, swelling, trouble breathing or other severe symptoms.")
         else:
-            st.warning(info.get("message", "No matching reviewed local medicine entry is available."))
+            st.warning(info.get("message", "Please check the medicine name and try again."))
 
     st.divider()
     with st.expander("Optional RxNorm identifier lookup (external service)"):

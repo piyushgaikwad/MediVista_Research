@@ -5,6 +5,7 @@ medication reconciliation service. Never silently correct OCR drug names.
 """
 from typing import Optional
 import re
+from urllib.parse import quote
 import requests
 
 MEDICINES = {
@@ -31,15 +32,67 @@ def normalize(text: str) -> str:
     return re.sub(r"\s+", " ", text.strip().lower())
 
 
-def verified_information(name: str, user_confirmed: bool) -> dict:
+def verified_information(name: str, user_confirmed: bool, context: str = "") -> dict:
     if not user_confirmed:
         return {"status": "requires_manual_confirmation", "message": "Confirm the medicine name with a pharmacist or prescriber before viewing drug-specific information."}
-    key = normalize(name)
-    if not key or not re.fullmatch(r"[a-z][a-z\s-]{1,79}", key):
-        return {"status": "invalid_name", "message": "Enter a complete generic medicine name. Do not guess from uncertain handwriting."}
-    if key not in MEDICINES:
-        return {"status": "not_in_reference_catalogue", "name": name.strip(), "message": "No locally reviewed medicine information available. Verify the name and consult a pharmacist.", "search_url": "https://medlineplus.gov/druginformation.html"}
-    return {"status": "educational_information", "medicine": MEDICINES[key], "warning": "This identifies common uses, not why this medicine was prescribed to this patient. Dose and schedule must be verified independently."}
+    typed = name.strip()
+    letters = re.sub(r"[^A-Za-z\s-]", " ", typed)
+    key = normalize(letters)
+    if len(key) < 2 or not re.fullmatch(r"[a-z][a-z\s-]{1,79}", key):
+        return {"status": "invalid_name", "message": "Enter the medicine name using letters, for example the name as written on the prescription."}
+    if key in MEDICINES:
+        return {"status": "educational_information", "medicine": MEDICINES[key], "warning": "This identifies common uses, not why this medicine was prescribed to this patient. Dose and schedule must be verified independently."}
+    ai = _ai_information(typed, key, context)
+    if ai:
+        return {"status": "educational_information", "ai_generated": True, "medicine": ai,
+                "warning": "It does not say why this medicine was prescribed to this patient. Dose and schedule must be verified independently with a pharmacist or prescriber."}
+    return {"status": "default_card", "name": typed,
+            "search_urls": {"DailyMed": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=" + quote(key),
+                            "MedlinePlus": "https://medlineplus.gov/search/?query=" + quote(key)}}
+
+
+def _ai_information(typed: str, key: str, context: str) -> Optional[dict]:
+    """Best-match patient education from Gemini. Always names the medicine it matched and says when it is a guess."""
+    from backend import gemini_client
+    if not gemini_client.enabled():
+        return None
+    import json
+    prompt = (
+        f"A patient typed the medicine name '{typed}' from a handwritten prescription. The name may be a brand name, a generic name "
+        "or a misread spelling. Find the most closely related real medicine, using the prescription text below for context "
+        "(form, strength, timing and the other medicines on it). Reply with JSON only: "
+        '{"matched_name":"the real medicine you matched, brand and generic if known","exact":true or false,'
+        '"confidence":"high, medium or low","purpose":"what it is commonly used for, one or two sentences",'
+        '"how_it_works":"one or two plain sentences","side_effects":["up to 6 common ones"],'
+        '"precautions":["up to 5 important cautions"]}. '
+        'Set "exact" to true only if the typed name is itself a real medicine name. '
+        "Do not give doses, schedules or personal treatment advice. Use plain language.\n\n"
+        f"Prescription text for context:\n{context[:1500]}"
+    )
+    try:
+        data = json.loads(gemini_client.generate(prompt, json_mode=True, max_tokens=1500))
+    except (RuntimeError, ValueError):
+        return None
+    if not isinstance(data, dict) or not str(data.get("purpose", "")).strip():
+        return None
+    matched = str(data.get("matched_name") or "").strip()[:100]
+    exact = bool(data.get("exact"))
+    confidence = str(data.get("confidence") or "low").strip().lower()
+    note = ""
+    if not exact and matched:
+        note = (f"Closest match: {matched} (confidence: {confidence}). The name you entered could not be matched exactly, "
+                "so this is a best guess based on spelling and the prescription text. Confirm the medicine with a pharmacist before relying on it.")
+    elif matched and matched.casefold() != typed.casefold():
+        note = f"Matched to: {matched}."
+    return {
+        "name": typed,
+        "purpose": str(data["purpose"]).strip(),
+        "how_it_works": str(data.get("how_it_works", "")).strip(),
+        "side_effects": [str(x).strip() for x in (data.get("side_effects") or []) if str(x).strip()][:6],
+        "precautions": [str(x).strip() for x in (data.get("precautions") or []) if str(x).strip()][:5],
+        "match_note": note,
+        "source": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=" + quote(matched or key),
+    }
 
 
 def rxnorm_exact_name_check(name: str, explicit_consent: bool = False) -> dict:

@@ -112,7 +112,7 @@ TrOCR works on line images and may make serious transcription mistakes; it is **
 Workflow: OCR -> editable tentative transcription -> human confirmation with pharmacist/prescriber ->
 small reviewed local drug information catalogue -> optional consent-based RxNorm identifier lookup.
 The catalogue currently contains **metformin and amlodipine only**, and gives no patient-specific directions.
-Other medicine names return `not_in_reference_catalogue` rather than fabricated uses or warnings.
+Other names: with Gemini enabled (`RX_PROVIDER=gemini`) the closest matching medicine is described and clearly labelled as an AI best guess; otherwise a `default_card` with official search links is shown. No medicine is ever silently auto-corrected.
 No file upload is persisted by the prescription API. The optional RxNorm lookup transmits only the manually
 entered name and requires a checkbox.
 

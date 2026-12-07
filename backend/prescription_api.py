@@ -14,6 +14,7 @@ LANGUAGES = {"English", "Hindi", "Marathi", "Spanish", "French", "Arabic", "Germ
 class VerifyRequest(BaseModel):
     medicine_name: str = Field(min_length=1, max_length=100)
     confirmed_with_pharmacist_or_prescriber: bool = False
+    context: str = Field(default="", max_length=1500)
 
 
 class TranslateRequest(VerifyRequest):
@@ -54,7 +55,7 @@ async def extract_prescription(file: UploadFile = File(...), mode: str = "tesser
 
 @router.post("/verify")
 def verify_medicine(req: VerifyRequest):
-    return verified_information(req.medicine_name, req.confirmed_with_pharmacist_or_prescriber)
+    return verified_information(req.medicine_name, req.confirmed_with_pharmacist_or_prescriber, req.context)
 
 
 @router.post("/translate")
