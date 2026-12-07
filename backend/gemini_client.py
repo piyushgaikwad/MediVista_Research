@@ -57,7 +57,7 @@ def generate(prompt: str, image_jpeg: bytes | None = None, json_mode: bool = Fal
     parts = [{"text": prompt}]
     if image_jpeg:
         parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(image_jpeg).decode()}})
-    config = {"temperature": 0, "maxOutputTokens": max_tokens}
+    config = {"temperature": 0, "maxOutputTokens": max_tokens + 2048}  # headroom for model reasoning tokens
     if json_mode:
         config["responseMimeType"] = "application/json"
     model = _model(key)

@@ -11,7 +11,14 @@ ALLERGENS = ['dairy', 'eggs', 'fish', 'shellfish', 'peanuts', 'tree nuts', 'soy'
 def show():
     st.title('🥗 MediVista SmartDiet')
     st.caption('Culturally personalized, example meal plans · Research prototype · Not individual medical nutrition therapy')
-    st.info('Select cuisine first. SmartDiet uses curated meal templates, not an LLM to invent nutrition amounts. Report observations are not diagnoses.')
+    try:
+        provider = requests.get(API + '/smartdiet/options', timeout=5).json().get('provider')
+    except (requests.RequestException, ValueError):
+        provider = None
+    if provider == 'gemini':
+        st.info('AI mode: your selections (cuisine, preference, goal, days, allergies) are sent to Google Gemini, which writes the menu. Your report text is not sent. The menu is checked against your allergies and diet type, but may still contain mistakes.')
+    else:
+        st.info('Select cuisine first. SmartDiet uses curated meal templates, not an LLM to invent nutrition amounts. Report observations are not diagnoses.')
 
     cuisine = st.selectbox('1. Choose your cuisine', CUISINES, key='sd_cuisine')
     preference = st.radio('2. Food preference', ['vegetarian', 'nonvegetarian', 'vegan'], horizontal=True, key='sd_pref')
@@ -52,7 +59,7 @@ def show():
             'glass_ml': int(glass),
         }
         try:
-            response = requests.post(API + '/smartdiet/plan', json=payload, timeout=30)
+            response = requests.post(API + '/smartdiet/plan', json=payload, timeout=120)
             if not response.ok:
                 try:
                     detail = response.json().get('detail', response.text)
@@ -70,12 +77,16 @@ def show():
         return
     if result['status'] != 'sample_plan':
         st.error('Automated meal plan paused: ' + ('clinician review needed' if result['status'] == 'requires_clinician_review' else 'no compatible recipe'))
+        if result['safety']:
+            st.warning(result['safety'][0])
     else:
         st.subheader(f"{result['cuisine']} — {len(result['days'])}-day sample plan")
         for day in result['days']:
             with st.expander(f"Day {day['day']}", expanded=day['day']==1):
                 for meal, dish in day['meals'].items():
                     st.markdown(f'**{meal.capitalize()}:** {dish}')
+                    if day.get('ingredients', {}).get(meal):
+                        st.caption('Ingredients: ' + ', '.join(day['ingredients'][meal]))
         st.download_button('Download meal plan JSON', json.dumps(result, indent=2), file_name='medivista_smartdiet_plan.json', mime='application/json')
 
     st.subheader('Hydration')

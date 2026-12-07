@@ -27,7 +27,7 @@ def show(api):
     except Exception:
         provider = None
     if "AI vision" in mode_label and provider == "gemini":
-        st.info("Cloud mode: the prescription image and its text are sent to Google Gemini. Use only synthetic or de-identified prescriptions.")
+        st.info("Use only synthetic or de-identified prescriptions.")
     mode_id = "vision" if "AI vision" in mode_label else "trocr-trained" if "Fine-tuned" in mode_label else ("trocr" if "TrOCR" in mode_label else "tesseract")
 
     if upload:

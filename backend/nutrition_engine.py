@@ -66,8 +66,12 @@ def make_plan(payload: dict[str, Any]) -> dict[str, Any]:
     safety.append('For blood-pressure support, use little added salt, favor unprocessed foods, and check package labels.')
     if payload.get('fluid_restriction'):
         safety.append('Fluid restriction reported: follow the specific clinician-prescribed beverage target; do not use a generic water goal.')
-    clinician_review = any(bool(payload.get(k)) for k in ('kidney_disease', 'heart_failure', 'high_potassium', 'fluid_restriction', 'complex_medications'))
+    labels = {'kidney_disease': 'Kidney disease', 'heart_failure': 'Heart failure', 'high_potassium': 'High blood potassium',
+              'fluid_restriction': 'Fluid restriction', 'complex_medications': 'Medicines needing special review, or unsure'}
+    triggered = [label for key, label in labels.items() if payload.get(key)]
+    clinician_review = bool(triggered)
     if clinician_review:
+        safety.insert(0, 'Plan paused because these safety answers are ticked: ' + ', '.join(triggered) + '. Untick them if they do not apply to you.')
         return {
             'status': 'requires_clinician_review', 'cuisine': cuisine, 'days': [],
             'safety': safety + [
@@ -77,6 +81,27 @@ def make_plan(payload: dict[str, Any]) -> dict[str, Any]:
             'hydration': hydration(payload), 'report': health,
             'sources': ['https://www.nhlbi.nih.gov/health/dash-eating-plan', 'https://www.kidney.org/kidney-topics/potassium-your-ckd-diet'],
         }
+    ai_note = None
+    from backend import gemini_client
+    if gemini_client.enabled():
+        from backend.nutrition_gemini import generate_menu
+        try:
+            menu = generate_menu(cuisine, preference, goal, days, allergies)
+            safety.append('This menu was written by an AI model (Google Gemini) from your selections. It is checked automatically for your allergens and diet type, but ingredient lists can still be wrong. Dishes have no verified nutrient values.')
+            if allergies:
+                safety.append('Allergen checks use ingredient text only. Check actual ingredients, labels, substitutions and cross-contact before eating.')
+            safety.append('Portions depend on medical history and energy needs; use a registered dietitian for personal targets.')
+            return {
+                'status': 'sample_plan', 'source': 'gemini', 'cuisine': cuisine, 'preference': preference, 'goal': goal,
+                'days': [{'day': d['day'], 'meals': {m: i['name'] for m, i in d['meals'].items()},
+                          'ingredients': {m: i['ingredients'] for m, i in d['meals'].items()}} for d in menu],
+                'safety': safety, 'hydration': hydration(payload), 'report': health,
+                'sources': ['https://www.nhlbi.nih.gov/health/dash-eating-plan', 'https://www.nhlbi.nih.gov/health/dash/living-with-dash'],
+            }
+        except RuntimeError as exc:
+            ai_note = f'AI menu unavailable ({exc}) A curated example menu is shown instead.'
+    if ai_note:
+        safety.append(ai_note)
     recipes = catalog()[cuisine][preference]
     meal_days = []
     for day in range(days):

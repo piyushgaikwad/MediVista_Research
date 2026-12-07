@@ -24,7 +24,9 @@ class PlanRequest(BaseModel):
 
 @router.get('/options')
 def options():
-    return {'cuisines': SUPPORTED, 'preferences': ['vegetarian', 'nonvegetarian', 'vegan'], 'allergens': ALLERGENS}
+    from backend import gemini_client
+    return {'cuisines': SUPPORTED, 'preferences': ['vegetarian', 'nonvegetarian', 'vegan'], 'allergens': ALLERGENS,
+            'provider': 'gemini' if gemini_client.enabled() else 'catalogue'}
 
 
 @router.post('/plan')
