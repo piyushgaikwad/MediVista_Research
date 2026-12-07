@@ -1,0 +1,1714 @@
+{
+  "Indian": {
+    "vegetarian": {
+      "breakfast": [
+        {
+          "name": "Vegetable poha with unsalted peanuts",
+          "allergens": [
+            "peanuts"
+          ]
+        },
+        {
+          "name": "Vegetable upma",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Savory oats with vegetables",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Whole-wheat roti, masoor dal and cabbage sabzi",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Brown rice, chickpea curry and cucumber",
+          "allergens": []
+        },
+        {
+          "name": "Roti, moong dal and roasted cauliflower",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Orange and roasted unsalted chana",
+          "allergens": []
+        },
+        {
+          "name": "Pear and unsalted pumpkin seeds",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Vegetable and lentil khichdi",
+          "allergens": []
+        },
+        {
+          "name": "Roti with mixed-vegetable sabzi and dal",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Brown rice, dal and sautéed green beans",
+          "allergens": []
+        }
+      ]
+    },
+    "vegan": {
+      "breakfast": [
+        {
+          "name": "Vegetable poha with unsalted peanuts",
+          "allergens": [
+            "peanuts"
+          ]
+        },
+        {
+          "name": "Vegetable upma",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Savory oats with vegetables",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Whole-wheat roti, masoor dal and cabbage sabzi",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Brown rice, chickpea curry and cucumber",
+          "allergens": []
+        },
+        {
+          "name": "Roti, moong dal and roasted cauliflower",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Orange and roasted unsalted chana",
+          "allergens": []
+        },
+        {
+          "name": "Pear and unsalted pumpkin seeds",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Vegetable and lentil khichdi",
+          "allergens": []
+        },
+        {
+          "name": "Roti with mixed-vegetable sabzi and dal",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Brown rice, dal and sautéed green beans",
+          "allergens": []
+        }
+      ]
+    },
+    "nonvegetarian": {
+      "breakfast": [
+        {
+          "name": "Vegetable poha with unsalted peanuts",
+          "allergens": [
+            "peanuts"
+          ]
+        },
+        {
+          "name": "Vegetable upma",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Savory oats with vegetables",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Grilled chicken with roti and vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Brown rice, chickpea curry and cucumber",
+          "allergens": []
+        },
+        {
+          "name": "Egg and vegetable whole-wheat wrap",
+          "allergens": [
+            "wheat",
+            "eggs"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Orange and roasted unsalted chana",
+          "allergens": []
+        },
+        {
+          "name": "Pear and unsalted pumpkin seeds",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Grilled chicken with roti and vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Roti with mixed-vegetable sabzi and dal",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Egg and vegetable whole-wheat wrap",
+          "allergens": [
+            "wheat",
+            "eggs"
+          ]
+        }
+      ]
+    }
+  },
+  "American": {
+    "vegetarian": {
+      "breakfast": [
+        {
+          "name": "Oatmeal with berries and cinnamon",
+          "allergens": []
+        },
+        {
+          "name": "Whole-grain toast with avocado and tomato",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Overnight oats with sliced apple",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Quinoa, black bean and vegetable bowl",
+          "allergens": []
+        },
+        {
+          "name": "Whole-grain hummus and vegetable sandwich",
+          "allergens": []
+        },
+        {
+          "name": "Baked sweet potato with beans and salad",
+          "allergens": []
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple with unsalted peanut butter",
+          "allergens": [
+            "peanuts"
+          ]
+        },
+        {
+          "name": "Fresh berries and unsalted walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Carrot sticks with homemade no-salt hummus",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Lentil vegetable soup and whole-grain toast",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Roasted squash and chickpea bowl",
+          "allergens": []
+        },
+        {
+          "name": "Baked potato with broccoli and white beans",
+          "allergens": []
+        }
+      ]
+    },
+    "vegan": {
+      "breakfast": [
+        {
+          "name": "Oatmeal with berries and cinnamon",
+          "allergens": []
+        },
+        {
+          "name": "Whole-grain toast with avocado and tomato",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Overnight oats with sliced apple",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Quinoa, black bean and vegetable bowl",
+          "allergens": []
+        },
+        {
+          "name": "Whole-grain hummus and vegetable sandwich",
+          "allergens": []
+        },
+        {
+          "name": "Baked sweet potato with beans and salad",
+          "allergens": []
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple with unsalted peanut butter",
+          "allergens": [
+            "peanuts"
+          ]
+        },
+        {
+          "name": "Fresh berries and unsalted walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Carrot sticks with homemade no-salt hummus",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Lentil vegetable soup and whole-grain toast",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Roasted squash and chickpea bowl",
+          "allergens": []
+        },
+        {
+          "name": "Baked potato with broccoli and white beans",
+          "allergens": []
+        }
+      ]
+    },
+    "nonvegetarian": {
+      "breakfast": [
+        {
+          "name": "Oatmeal with berries and cinnamon",
+          "allergens": []
+        },
+        {
+          "name": "Whole-grain toast with avocado and tomato",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Overnight oats with sliced apple",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Baked salmon, sweet potato and broccoli",
+          "allergens": [
+            "fish"
+          ]
+        },
+        {
+          "name": "Whole-grain hummus and vegetable sandwich",
+          "allergens": []
+        },
+        {
+          "name": "Turkey and vegetable whole-grain bowl",
+          "allergens": []
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple with unsalted peanut butter",
+          "allergens": [
+            "peanuts"
+          ]
+        },
+        {
+          "name": "Fresh berries and unsalted walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Carrot sticks with homemade no-salt hummus",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Baked salmon, sweet potato and broccoli",
+          "allergens": [
+            "fish"
+          ]
+        },
+        {
+          "name": "Roasted squash and chickpea bowl",
+          "allergens": []
+        },
+        {
+          "name": "Turkey and vegetable whole-grain bowl",
+          "allergens": []
+        }
+      ]
+    }
+  },
+  "Mexican": {
+    "vegetarian": {
+      "breakfast": [
+        {
+          "name": "Vegetable and black bean corn tortillas",
+          "allergens": []
+        },
+        {
+          "name": "Oatmeal with cinnamon and berries",
+          "allergens": []
+        },
+        {
+          "name": "Corn tortilla with avocado and tomatoes",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Brown rice, black beans and fajita vegetables",
+          "allergens": []
+        },
+        {
+          "name": "Vegetable corn tacos with cabbage",
+          "allergens": []
+        },
+        {
+          "name": "Quinoa, beans, tomato and cilantro bowl",
+          "allergens": []
+        }
+      ],
+      "snack": [
+        {
+          "name": "Papaya with lime",
+          "allergens": []
+        },
+        {
+          "name": "Orange and unsalted pumpkin seeds",
+          "allergens": []
+        },
+        {
+          "name": "Apple and unsalted peanuts",
+          "allergens": [
+            "peanuts"
+          ]
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Grilled vegetable corn tacos",
+          "allergens": []
+        },
+        {
+          "name": "Bean and vegetable stuffed peppers",
+          "allergens": []
+        },
+        {
+          "name": "Brown rice, pinto beans and zucchini",
+          "allergens": []
+        }
+      ]
+    },
+    "vegan": {
+      "breakfast": [
+        {
+          "name": "Vegetable and black bean corn tortillas",
+          "allergens": []
+        },
+        {
+          "name": "Oatmeal with cinnamon and berries",
+          "allergens": []
+        },
+        {
+          "name": "Corn tortilla with avocado and tomatoes",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Brown rice, black beans and fajita vegetables",
+          "allergens": []
+        },
+        {
+          "name": "Vegetable corn tacos with cabbage",
+          "allergens": []
+        },
+        {
+          "name": "Quinoa, beans, tomato and cilantro bowl",
+          "allergens": []
+        }
+      ],
+      "snack": [
+        {
+          "name": "Papaya with lime",
+          "allergens": []
+        },
+        {
+          "name": "Orange and unsalted pumpkin seeds",
+          "allergens": []
+        },
+        {
+          "name": "Apple and unsalted peanuts",
+          "allergens": [
+            "peanuts"
+          ]
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Grilled vegetable corn tacos",
+          "allergens": []
+        },
+        {
+          "name": "Bean and vegetable stuffed peppers",
+          "allergens": []
+        },
+        {
+          "name": "Brown rice, pinto beans and zucchini",
+          "allergens": []
+        }
+      ]
+    },
+    "nonvegetarian": {
+      "breakfast": [
+        {
+          "name": "Vegetable and black bean corn tortillas",
+          "allergens": []
+        },
+        {
+          "name": "Oatmeal with cinnamon and berries",
+          "allergens": []
+        },
+        {
+          "name": "Corn tortilla with avocado and tomatoes",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Grilled chicken fajita bowl with no-salt spices",
+          "allergens": []
+        },
+        {
+          "name": "Vegetable corn tacos with cabbage",
+          "allergens": []
+        },
+        {
+          "name": "Chicken and black bean vegetable bowl",
+          "allergens": []
+        }
+      ],
+      "snack": [
+        {
+          "name": "Papaya with lime",
+          "allergens": []
+        },
+        {
+          "name": "Orange and unsalted pumpkin seeds",
+          "allergens": []
+        },
+        {
+          "name": "Apple and unsalted peanuts",
+          "allergens": [
+            "peanuts"
+          ]
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Grilled chicken fajita bowl with no-salt spices",
+          "allergens": []
+        },
+        {
+          "name": "Bean and vegetable stuffed peppers",
+          "allergens": []
+        },
+        {
+          "name": "Chicken and black bean vegetable bowl",
+          "allergens": []
+        }
+      ]
+    }
+  },
+  "Mediterranean": {
+    "vegetarian": {
+      "breakfast": [
+        {
+          "name": "Oats, berries and chopped walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Whole-grain toast, tomato and olive oil",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Fruit and overnight oats",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Chickpea, cucumber and tomato salad with bulgur",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Lentil and vegetable salad",
+          "allergens": []
+        },
+        {
+          "name": "Whole-grain pita with homemade low-salt hummus",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Pear and unsalted pistachios",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Orange and a few unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Cucumber slices and homemade hummus",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Lentil soup with roasted vegetables",
+          "allergens": []
+        },
+        {
+          "name": "Bulgur with chickpeas and grilled vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "White bean and tomato vegetable stew",
+          "allergens": []
+        }
+      ]
+    },
+    "vegan": {
+      "breakfast": [
+        {
+          "name": "Oats, berries and chopped walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Whole-grain toast, tomato and olive oil",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Fruit and overnight oats",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Chickpea, cucumber and tomato salad with bulgur",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Lentil and vegetable salad",
+          "allergens": []
+        },
+        {
+          "name": "Whole-grain pita with homemade low-salt hummus",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Pear and unsalted pistachios",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Orange and a few unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Cucumber slices and homemade hummus",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Lentil soup with roasted vegetables",
+          "allergens": []
+        },
+        {
+          "name": "Bulgur with chickpeas and grilled vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "White bean and tomato vegetable stew",
+          "allergens": []
+        }
+      ]
+    },
+    "nonvegetarian": {
+      "breakfast": [
+        {
+          "name": "Oats, berries and chopped walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Whole-grain toast, tomato and olive oil",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Fruit and overnight oats",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Baked fish with bulgur and vegetables",
+          "allergens": [
+            "wheat",
+            "fish"
+          ]
+        },
+        {
+          "name": "Lentil and vegetable salad",
+          "allergens": []
+        },
+        {
+          "name": "Roasted salmon with whole grains and zucchini",
+          "allergens": [
+            "fish"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Pear and unsalted pistachios",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Orange and a few unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Cucumber slices and homemade hummus",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Baked fish with bulgur and vegetables",
+          "allergens": [
+            "wheat",
+            "fish"
+          ]
+        },
+        {
+          "name": "Bulgur with chickpeas and grilled vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Roasted salmon with whole grains and zucchini",
+          "allergens": [
+            "fish"
+          ]
+        }
+      ]
+    }
+  },
+  "Chinese": {
+    "vegetarian": {
+      "breakfast": [
+        {
+          "name": "Vegetable rice congee with ginger",
+          "allergens": []
+        },
+        {
+          "name": "Rice with steamed greens and tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Warm oats with pear and cinnamon",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Brown rice, ginger tofu and bok choy",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Vegetable rice bowl with tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Stir-fried cabbage and tofu with brown rice",
+          "allergens": [
+            "soy"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Pear and unsalted cashews",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Mandarin oranges",
+          "allergens": []
+        },
+        {
+          "name": "Cucumber and carrot sticks",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Ginger vegetable tofu stir-fry with rice",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Mushroom and vegetable noodle bowl with no-salt broth",
+          "allergens": []
+        },
+        {
+          "name": "Steamed greens, tofu and brown rice",
+          "allergens": [
+            "soy"
+          ]
+        }
+      ]
+    },
+    "vegan": {
+      "breakfast": [
+        {
+          "name": "Vegetable rice congee with ginger",
+          "allergens": []
+        },
+        {
+          "name": "Rice with steamed greens and tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Warm oats with pear and cinnamon",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Brown rice, ginger tofu and bok choy",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Vegetable rice bowl with tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Stir-fried cabbage and tofu with brown rice",
+          "allergens": [
+            "soy"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Pear and unsalted cashews",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Mandarin oranges",
+          "allergens": []
+        },
+        {
+          "name": "Cucumber and carrot sticks",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Ginger vegetable tofu stir-fry with rice",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Mushroom and vegetable noodle bowl with no-salt broth",
+          "allergens": []
+        },
+        {
+          "name": "Steamed greens, tofu and brown rice",
+          "allergens": [
+            "soy"
+          ]
+        }
+      ]
+    },
+    "nonvegetarian": {
+      "breakfast": [
+        {
+          "name": "Vegetable rice congee with ginger",
+          "allergens": []
+        },
+        {
+          "name": "Rice with steamed greens and tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Warm oats with pear and cinnamon",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Steamed fish with ginger and bok choy",
+          "allergens": [
+            "fish"
+          ]
+        },
+        {
+          "name": "Vegetable rice bowl with tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Ginger chicken with steamed vegetables",
+          "allergens": []
+        }
+      ],
+      "snack": [
+        {
+          "name": "Pear and unsalted cashews",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Mandarin oranges",
+          "allergens": []
+        },
+        {
+          "name": "Cucumber and carrot sticks",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Steamed fish with ginger and bok choy",
+          "allergens": [
+            "fish"
+          ]
+        },
+        {
+          "name": "Mushroom and vegetable noodle bowl with no-salt broth",
+          "allergens": []
+        },
+        {
+          "name": "Ginger chicken with steamed vegetables",
+          "allergens": []
+        }
+      ]
+    }
+  },
+  "Italian": {
+    "vegetarian": {
+      "breakfast": [
+        {
+          "name": "Oatmeal with strawberries",
+          "allergens": []
+        },
+        {
+          "name": "Whole-grain toast with tomato and basil",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Fruit and oats",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Whole-wheat pasta with no-salt tomato sauce and vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "White bean and kale salad with bread",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Minestrone with no-salt-added beans",
+          "allergens": []
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Pear and unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Fresh strawberries",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "White bean and vegetable soup",
+          "allergens": []
+        },
+        {
+          "name": "Whole-wheat pasta with mushrooms and spinach",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Roasted vegetable and farro bowl",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ]
+    },
+    "vegan": {
+      "breakfast": [
+        {
+          "name": "Oatmeal with strawberries",
+          "allergens": []
+        },
+        {
+          "name": "Whole-grain toast with tomato and basil",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Fruit and oats",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Whole-wheat pasta with no-salt tomato sauce and vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "White bean and kale salad with bread",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Minestrone with no-salt-added beans",
+          "allergens": []
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Pear and unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Fresh strawberries",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "White bean and vegetable soup",
+          "allergens": []
+        },
+        {
+          "name": "Whole-wheat pasta with mushrooms and spinach",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Roasted vegetable and farro bowl",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ]
+    },
+    "nonvegetarian": {
+      "breakfast": [
+        {
+          "name": "Oatmeal with strawberries",
+          "allergens": []
+        },
+        {
+          "name": "Whole-grain toast with tomato and basil",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Fruit and oats",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Baked fish with tomato and vegetables",
+          "allergens": [
+            "fish"
+          ]
+        },
+        {
+          "name": "White bean and kale salad with bread",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Lemon chicken with farro and vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Pear and unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Fresh strawberries",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Baked fish with tomato and vegetables",
+          "allergens": [
+            "fish"
+          ]
+        },
+        {
+          "name": "Whole-wheat pasta with mushrooms and spinach",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Lemon chicken with farro and vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ]
+    }
+  },
+  "Middle Eastern": {
+    "vegetarian": {
+      "breakfast": [
+        {
+          "name": "Whole-grain pita with unsalted hummus and tomato",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Oats with chopped dates and walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Tomato and cucumber with whole-grain flatbread",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Tabbouleh with chickpeas and vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Lentils and bulgur with side salad",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Whole-grain pita and homemade low-salt hummus",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted pistachios",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Fresh orange and unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Carrot sticks and homemade hummus",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Lentil stew with roasted vegetables",
+          "allergens": []
+        },
+        {
+          "name": "Bulgur, chickpeas and cucumber salad",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Baked eggplant with tomato and beans",
+          "allergens": []
+        }
+      ]
+    },
+    "vegan": {
+      "breakfast": [
+        {
+          "name": "Whole-grain pita with unsalted hummus and tomato",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Oats with chopped dates and walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Tomato and cucumber with whole-grain flatbread",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Tabbouleh with chickpeas and vegetables",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Lentils and bulgur with side salad",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Whole-grain pita and homemade low-salt hummus",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted pistachios",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Fresh orange and unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Carrot sticks and homemade hummus",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Lentil stew with roasted vegetables",
+          "allergens": []
+        },
+        {
+          "name": "Bulgur, chickpeas and cucumber salad",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Baked eggplant with tomato and beans",
+          "allergens": []
+        }
+      ]
+    },
+    "nonvegetarian": {
+      "breakfast": [
+        {
+          "name": "Whole-grain pita with unsalted hummus and tomato",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Oats with chopped dates and walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Tomato and cucumber with whole-grain flatbread",
+          "allergens": [
+            "wheat"
+          ]
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Grilled chicken with tabbouleh and salad",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Lentils and bulgur with side salad",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Chicken and roasted vegetable whole-grain bowl",
+          "allergens": []
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted pistachios",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Fresh orange and unsalted almonds",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Carrot sticks and homemade hummus",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Grilled chicken with tabbouleh and salad",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Bulgur, chickpeas and cucumber salad",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Chicken and roasted vegetable whole-grain bowl",
+          "allergens": []
+        }
+      ]
+    }
+  },
+  "Japanese": {
+    "vegetarian": {
+      "breakfast": [
+        {
+          "name": "Rice, steamed greens and tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Oatmeal with sliced pear",
+          "allergens": []
+        },
+        {
+          "name": "Rice and vegetable soup with no-salt broth",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Brown rice with tofu and steamed vegetables",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Vegetable soba bowl with no-salt broth",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Rice with mushrooms, cabbage and tofu",
+          "allergens": [
+            "soy"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Mandarin oranges and unsalted seeds",
+          "allergens": []
+        },
+        {
+          "name": "Pear slices",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Vegetable rice bowl with grilled tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Soba noodles with vegetables and low-sodium seasoning",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Mushroom rice with steamed bok choy",
+          "allergens": []
+        }
+      ]
+    },
+    "vegan": {
+      "breakfast": [
+        {
+          "name": "Rice, steamed greens and tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Oatmeal with sliced pear",
+          "allergens": []
+        },
+        {
+          "name": "Rice and vegetable soup with no-salt broth",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Brown rice with tofu and steamed vegetables",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Vegetable soba bowl with no-salt broth",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Rice with mushrooms, cabbage and tofu",
+          "allergens": [
+            "soy"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Mandarin oranges and unsalted seeds",
+          "allergens": []
+        },
+        {
+          "name": "Pear slices",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Vegetable rice bowl with grilled tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Soba noodles with vegetables and low-sodium seasoning",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Mushroom rice with steamed bok choy",
+          "allergens": []
+        }
+      ]
+    },
+    "nonvegetarian": {
+      "breakfast": [
+        {
+          "name": "Rice, steamed greens and tofu",
+          "allergens": [
+            "soy"
+          ]
+        },
+        {
+          "name": "Oatmeal with sliced pear",
+          "allergens": []
+        },
+        {
+          "name": "Rice and vegetable soup with no-salt broth",
+          "allergens": []
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Grilled salmon, rice and cucumber",
+          "allergens": [
+            "fish"
+          ]
+        },
+        {
+          "name": "Vegetable soba bowl with no-salt broth",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Steamed fish with ginger and rice",
+          "allergens": [
+            "fish"
+          ]
+        }
+      ],
+      "snack": [
+        {
+          "name": "Apple and unsalted walnuts",
+          "allergens": [
+            "tree nuts"
+          ]
+        },
+        {
+          "name": "Mandarin oranges and unsalted seeds",
+          "allergens": []
+        },
+        {
+          "name": "Pear slices",
+          "allergens": []
+        }
+      ],
+      "dinner": [
+        {
+          "name": "Grilled salmon, rice and cucumber",
+          "allergens": [
+            "fish"
+          ]
+        },
+        {
+          "name": "Soba noodles with vegetables and low-sodium seasoning",
+          "allergens": [
+            "wheat"
+          ]
+        },
+        {
+          "name": "Steamed fish with ginger and rice",
+          "allergens": [
+            "fish"
+          ]
+        }
+      ]
+    }
+  }
+}

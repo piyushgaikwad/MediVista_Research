@@ -1,0 +1,8 @@
+Title: Cholesterol and Triglycerides — educational reference
+Publisher and reference: MedlinePlus (NIH/NLM)
+Source URL: https://medlineplus.gov/cholesterol.html
+Source note: Original educational summary written for a software prototype; not a verbatim republication of the source and not a substitute for current clinical guidelines. Verify facts using the URL.
+
+A lipid panel may include total cholesterol, LDL cholesterol, HDL cholesterol and triglycerides. These measure different substances and should not be confused with one another. Cholesterol is a waxy substance used by the body, while triglycerides are a type of fat in blood.
+Treatment decisions depend on an individual's overall cardiovascular risk and clinical context. A clinician may recommend dietary changes, physical activity or medication, but the patient should not change prescriptions based on an educational assistant.
+The report's numerical results and units must be copied accurately, and an out-of-range triglyceride result must not be described as normal. A broadly used adult triglyceride category considers 150–199 mg/dL borderline high, but reference intervals and interpretation can differ.

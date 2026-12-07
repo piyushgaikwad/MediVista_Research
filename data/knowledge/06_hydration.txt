@@ -1,0 +1,7 @@
+Title: Hydration and fluid safety — educational reference
+Publisher and reference: National Academies / NIDDK background
+Source URL: https://www.niddk.nih.gov/health-information/kidney-disease
+Source note: Original educational summary written for a software prototype; not a verbatim republication of the source and not a substitute for current clinical guidelines. Verify facts using the URL.
+
+Water needs vary by person and circumstances. A laboratory report or high blood pressure reading by itself cannot determine an appropriate number of glasses of water per day. Total water includes beverages and food; recommended reference intake figures are not individual prescriptions.
+Heart failure, kidney disease, clinician-directed fluid restriction, medications, and other conditions can change safe fluid intake. For such patients, use prescribed targets or consult the treating healthcare team. The app only converts a clinician-supplied beverage volume into glass equivalents; it does not decide the correct volume.

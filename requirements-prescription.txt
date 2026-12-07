@@ -1,0 +1,7 @@
+# Optional handwriting model (~hundreds of MB download). Base mode uses Tesseract.
+transformers>=4.40,<5
+sentencepiece>=0.2
+opencv-python-headless>=4.8
+numpy>=1.26
+# Install torch according to your Mac/OS; it is required by the TrOCR model.
+torch>=2.2

@@ -1,0 +1,4 @@
+# Optional OCR fine-tuning only (large initial model download)
+-r requirements-prescription.txt
+accelerate>=0.34,<2
+transformers>=4.46,<4.49

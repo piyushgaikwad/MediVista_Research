@@ -1,0 +1,7 @@
+Title: Kidney Tests: eGFR and Creatinine — educational reference
+Publisher and reference: National Kidney Foundation
+Source URL: https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr
+Source note: Original educational summary written for a software prototype; not a verbatim republication of the source and not a substitute for current clinical guidelines. Verify facts using the URL.
+
+Estimated glomerular filtration rate (eGFR) is a calculated estimate of how well kidneys filter blood. It is not an erythrocyte sedimentation rate (ESR). Creatinine is a waste product used in assessing kidney function. The results must be interpreted with age, health status, trends, urine testing and clinician input.
+A single eGFR result alone usually does not establish chronic kidney disease. For people with reduced kidney function, potassium intake, protein choices and fluid limits may require individualized clinical guidance. Do not recommend potassium supplements or salt substitutes automatically.

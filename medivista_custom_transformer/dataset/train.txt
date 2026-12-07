@@ -1,0 +1,7 @@
+Blood pressure is the force of blood against artery walls. It is measured with systolic and diastolic numbers.
+An HbA1c test estimates average blood sugar over approximately two to three months.
+A complete blood count measures several blood cell components, including red blood cells and white blood cells.
+Medical test results should be considered alongside laboratory reference ranges and professional clinical interpretation.
+An eGFR is an estimate of kidney filtration function. It is not the erythrocyte sedimentation rate.
+Triglycerides are a form of fat in the blood. A reference interval helps identify flagged values.
+Healthcare information should not be treated as an automatic diagnosis.

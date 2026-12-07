@@ -1,0 +1,8 @@
+Title: Hemoglobin A1c and Glucose — educational reference
+Publisher and reference: MedlinePlus (NIH/NLM)
+Source URL: https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/
+Source note: Original educational summary written for a software prototype; not a verbatim republication of the source and not a substitute for current clinical guidelines. Verify facts using the URL.
+
+An HbA1c (A1c, glycated hemoglobin) test estimates average blood glucose over approximately the past two to three months. It is distinct from a glucose test, which measures blood sugar at the time the blood sample is obtained. The interpretation of a glucose result depends on whether it was fasting, random, or part of another test.
+Commonly used HbA1c categories for nonpregnant adults are below 5.7% for typical range, 5.7–6.4% for prediabetes, and 6.5% or above within a diabetes diagnostic range. These categories do not by themselves diagnose someone; a qualified professional interprets context and may arrange confirmatory testing. Some medical conditions affect A1c reliability.
+Report-specific laboratory intervals and clinician advice are important. A value of HbA1c 5.7% should not automatically be called within range when the printed upper limit is 5.6%.

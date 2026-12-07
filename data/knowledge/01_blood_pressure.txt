@@ -1,0 +1,9 @@
+Title: High Blood Pressure — educational reference
+Publisher and reference: MedlinePlus (NIH/NLM)
+Source URL: https://medlineplus.gov/highbloodpressure.html
+Source note: Original educational summary written for a software prototype; not a verbatim republication of the source and not a substitute for current clinical guidelines. Verify facts using the URL.
+
+Blood pressure measures the force of blood pushing against artery walls. A reading is usually written as two numbers, such as 120/80 mmHg. The top, systolic number measures pressure when the heart beats; the bottom, diastolic number measures pressure when the heart relaxes between beats.
+High blood pressure is also called hypertension. Many people have no symptoms. Diagnosis requires properly taken readings and clinical interpretation, not a single value mentioned in a report.
+Healthy habits include reducing excess sodium, being active when medically appropriate, maintaining a balanced eating pattern, and discussing blood pressure monitoring with a clinician. Medicines should never be started, stopped or adjusted based on a chatbot response.
+Severe symptoms such as chest pain, severe breathing difficulty, or sudden neurologic symptoms require emergency assessment.

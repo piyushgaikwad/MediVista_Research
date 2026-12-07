@@ -1,0 +1,8 @@
+SYNTHETIC LAB REPORT — not a real patient
+HbA1c: 5.7 % (reference 4.0-5.6) HIGH
+Glucose: 92 mg/dL (reference 70-99)
+Triglycerides: 163 mg/dL (reference below 150) HIGH
+Hematocrit: 38.3 % (reference 40-55) LOW
+Hemoglobin: 13.1 g/dL (reference 12-16)
+Blood pressure: 142/90 mmHg (illustrative reading, not a diagnosis)
+Note: Synthetic values only for educational software testing.

@@ -1,0 +1,7 @@
+Title: Complete Blood Count — educational reference
+Publisher and reference: MedlinePlus (NIH/NLM)
+Source URL: https://medlineplus.gov/lab-tests/complete-blood-count-cbc/
+Source note: Original educational summary written for a software prototype; not a verbatim republication of the source and not a substitute for current clinical guidelines. Verify facts using the URL.
+
+A complete blood count (CBC) can report red blood cell count, white blood cell count, platelet count, hemoglobin and hematocrit. Hemoglobin carries oxygen in red blood cells, while hematocrit is the proportion of blood volume occupied by red blood cells. They are not the same measurement.
+CBC results must be interpreted using the particular laboratory's reference intervals, units and the individual's clinical situation. Slightly out-of-range values can have many explanations and should be discussed with a clinician rather than interpreted as a certain diagnosis.
